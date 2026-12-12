@@ -6,6 +6,7 @@ KartManya uygulamasının indirdiği bütün içerikler tek depodadır.
 |---|---|---|
 | `oyun/` | `taboo.json` | Taboo kelimeleri ve yasaklı kelimeler |
 | `oyun/` | `dogruluk_cesaret.json` | Doğruluk ve cesaret soruları |
+| `oyun/` | `bilgi.json` | Bilgi Düellosu soruları |
 | `egitim/` | `universiteler.json` | Üniversite listesi; logolar `egitim/logo/` içinde |
 | `muzik/` | `muzikler.json` | Video müzikleri; sesler `muzik/ses/`, lisans metinleri `muzik/lisanslar/` içinde |
 
@@ -33,6 +34,12 @@ Soru (`tur`: DOGRULUK ya da CESARET, `mod`: NORMAL, CILGIN, SEVGILI ya da ITIRAF
 ```
 
 Soruların `id` değeri benzersiz olmalı ve sonradan değiştirilmemeli; çevrim içi oyunda telefonlar soruyu bu kimlikle bulur.
+
+Bilgi sorusu (`c`: dört seçenek, `d`: doğru seçeneğin sırası, 0'dan başlar):
+
+```json
+{"id": "B001", "k": "BILIM", "s": "Güneş'e en yakın gezegen hangisidir?", "c": ["Venüs", "Dünya", "Mars", "Merkür"], "d": 3}
+```
 
 ## Üniversite ekleme
 
